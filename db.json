@@ -1,39 +1,67 @@
 {
   "feedbacks": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Олександр Іваненко",
       "email": "oleksandr.i@example.com",
       "rating": 5,
       "message": "Чудовий сервіс! Все прийшло вчасно, якість продукту перевершила очікування."
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Марія Ковальчук",
       "email": "m.kovalchuk@test.ua",
       "rating": 3,
       "message": "Товар непоганий, але доставка затрималася на два дні. Сподіваюся, наступного разу буде швидше."
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Дмитро Петренко",
       "email": "dima.p@ukr.net",
       "rating": 4,
       "message": "Все працює стабільно. Окреме дякую службі підтримки за швидку консультацію."
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Олена Сидоренко",
       "email": "elena.s@provider.com",
       "rating": 2,
       "message": "На жаль, колір виявився зовсім іншим, ніж на фото. Оформила повернення."
     },
     {
-      "id": 5,
+      "id": "5",
       "name": "Андрій Ткаченко",
       "email": "a.tkachenko@work.ua",
       "rating": 5,
       "message": "Найкращий досвід покупки за останній час. Рекомендую всім знайомим!"
+    },
+    {
+      "id": "9048",
+      "name": "Test",
+      "email": "test@test.test",
+      "rating": 5,
+      "message": "Bla-bla-bla"
+    },
+    {
+      "id": "0571",
+      "name": "Test",
+      "email": "test@test.test",
+      "rating": 5,
+      "message": "qwertyuioqwerty"
+    },
+    {
+      "id": "b23c",
+      "name": "Test",
+      "email": "test@test.test",
+      "rating": 5,
+      "message": "qwertqwerty"
+    },
+    {
+      "id": "6922",
+      "name": "Test",
+      "email": "test@test.test",
+      "rating": 5,
+      "message": "аівавіавіавіавіа"
     }
   ]
 }

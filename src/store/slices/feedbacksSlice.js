@@ -29,6 +29,18 @@ export const getFeedbacks = createAsyncThunk(
   }
 );
 
+export const createFeedback = createAsyncThunk(
+  `${SLICE_NAME}/create`,
+  async (payload, thunkAPI) => {
+    try {
+      const { data } = await api.createFeedback(payload);
+      return data;
+    } catch (error) {
+      return thunkAPI.rejectWithValue(error.message);
+    }
+  }
+);
+
 const feedbacksSlice = createSlice({
   name: SLICE_NAME,
   initialState,
@@ -50,6 +62,18 @@ const feedbacksSlice = createSlice({
         state.feedbacks = action.payload;
       })
       .addCase(getFeedbacks.rejected, (state, action) => {
+        state.isFetching = false;
+        state.error = action.error.message;
+      })
+      .addCase(createFeedback.pending, state => {
+        state.isFetching = true;
+        state.error = null;
+      })
+      .addCase(createFeedback.fulfilled, (state, {payload}) => {
+        state.isFetching = false;
+        state.feedbacks.unshift(payload);
+      })
+      .addCase(createFeedback.rejected, (state, action) => {
         state.isFetching = false;
         state.error = action.error.message;
       });

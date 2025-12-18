@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { connect } from 'react-redux';
+import { Link } from 'react-router-dom';
 import {
   getFeedbacks,
   setHighOnly,
@@ -38,6 +39,11 @@ const Feedbacks = ({
               <span className={styles.rating}>⭐ {f.rating}</span>
             </div>
             <p className={styles.body}>{f.message}</p>
+            <div className={styles.itemActions}>
+              <Link to={`/feedbacks/${f.id}`} className={styles.detailsLink}>
+                Детальніше
+              </Link>
+            </div>
           </li>
         ))}
       </ul>

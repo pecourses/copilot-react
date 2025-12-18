@@ -19,3 +19,13 @@ export const getFeedbacks = (options = {}) => {
 
   return api.get('/feedbacks', { params: queryParams });
 };
+
+export const createFeedback = payload => api.post('/feedbacks', payload);
+
+export const getFeedbackById = id => api.get(`/feedbacks/${id}`);
+
+// Fetch a random quote from dummyjson (external API)
+export const getRandomQuote = () =>
+  axios.get('https://dummyjson.com/quotes/random');
+
+export default api;
