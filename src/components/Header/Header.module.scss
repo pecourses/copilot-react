@@ -1,0 +1,27 @@
+$bg: #0f172a;
+$muted: #cbd5e1;
+
+.appHeader {
+  width: 100%;
+  background: $bg;
+  color: #fff;
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navLink {
+  color: $muted;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+.brand {
+  margin: 0;
+}
